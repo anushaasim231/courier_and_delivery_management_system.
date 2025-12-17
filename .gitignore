@@ -1,0 +1,31 @@
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+sms_log.txt
+
+# Database files
+*.sql
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Composer
+vendor/
+
+# Node modules
+node_modules/
